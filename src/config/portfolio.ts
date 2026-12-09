@@ -1,4 +1,5 @@
-export type AccentColor = "primary" | "secondary" | "tertiary" | "success" | "warning" | "on-surface";
+export type AccentColor =
+  "primary" | "secondary" | "tertiary" | "success" | "warning" | "on-surface";
 
 export interface ProjectItem {
   id: string;
@@ -111,7 +112,7 @@ export const portfolioConfig: PortfolioConfig = {
     handle: "~/parsa.dev",
     fullName: "Parsa Taheri",
     role: "MERN + TypeScript Engineer",
-    email: "parsa.taheri.dev@gmail.com",
+    email: "taheriparsa719@gmail.com",
     location: "Tehran, Iran",
     age: 21,
     availabilityText: "Open for roles & freelance",
@@ -135,7 +136,7 @@ export const portfolioConfig: PortfolioConfig = {
     terminalConfig: {
       frontend: ["React", "Next.js", "TS", "Tailwind"],
       backend: ["Node.js", "Express.js"],
-      database: "MongoDB",
+      database: "MongoDB / Postgresql",
       env: ["Linux", "Neovim", "Docker"],
       vcs: "Git",
     },
@@ -150,53 +151,60 @@ export const portfolioConfig: PortfolioConfig = {
       { label: "Express & Docker", value: "backend" },
     ],
     items: [
+      // {
+      //   id: "pulsequeue",
+      //   title: "PulseQueue",
+      //   metric: "42ms p95",
+      //   metricColor: "success",
+      //   stackLabel: "Next.js • TypeScript • Tailwind • Express • MongoDB",
+      //   description:
+      //     "Distributed webhook delivery engine and background job monitor featuring exponential backoff retries and role-based team workspaces.",
+      //   categories: ["nextjs", "backend"],
+      //   liveUrl: "#contact",
+      //   sourceUrl: "https://github.com",
+      // },
+      // {
+      //   id: "kavir-commerce",
+      //   title: "Kavir Commerce",
+      //   metric: "99.94% uptime",
+      //   metricColor: "tertiary",
+      //   stackLabel: "React.js • TypeScript • Tailwind • Node.js • MongoDB",
+      //   description:
+      //     "Multi-vendor storefront and inventory API built with compound MongoDB aggregation pipelines, JWT refresh rotation, and automated Docker builds.",
+      //   categories: ["backend"],
+      //   liveUrl: "#contact",
+      //   sourceUrl: "https://github.com",
+      // },
       {
-        id: "pulsequeue",
-        title: "PulseQueue",
-        metric: "42ms p95",
-        metricColor: "success",
-        stackLabel: "Next.js • TypeScript • Tailwind • Express • MongoDB",
-        description:
-          "Distributed webhook delivery engine and background job monitor featuring exponential backoff retries and role-based team workspaces.",
-        categories: ["nextjs", "backend"],
-        liveUrl: "#contact",
-        sourceUrl: "https://github.com",
-      },
-      {
-        id: "kavir-commerce",
-        title: "Kavir Commerce",
-        metric: "99.94% uptime",
-        metricColor: "tertiary",
-        stackLabel: "React.js • TypeScript • Tailwind • Node.js • MongoDB",
-        description:
-          "Multi-vendor storefront and inventory API built with compound MongoDB aggregation pipelines, JWT refresh rotation, and automated Docker builds.",
-        categories: ["backend"],
-        liveUrl: "#contact",
-        sourceUrl: "https://github.com",
-      },
-      {
-        id: "termsync",
-        title: "TermSync",
+        id: "todo-app",
+        title: "Todo App",
         metric: "1.2k+ syncs",
         metricColor: "primary",
-        stackLabel: "Next.js • TypeScript • Tailwind • Express • Linux",
+        stackLabel: "React.js • Tailwind • Linux",
         description:
-          "CLI-first Neovim and Linux dotfiles hub with side-by-side config diffing, version snapshots, and encrypted token storage.",
-        categories: ["nextjs"],
+          "Modern webApp for managing todo's fully functional and powered by reactjs",
+        categories: ["ReactJs"],
         liveUrl: "#contact",
-        sourceUrl: "https://github.com",
+        sourceUrl: "https://github.com/parsa-taheri-stack/simple-todo-app",
       },
     ],
   },
   stackSection: {
     title: "Engineering stack",
-    subtitle: "Tools I reach for daily across frontend, backend, and Linux environments.",
+    subtitle:
+      "Tools I reach for daily across frontend, backend, and Linux environments.",
     groups: [
       {
         title: "Frontend & UI",
         tag: "Client & SSR",
         tagColor: "primary",
-        items: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit"],
+        items: [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Redux Toolkit",
+        ],
       },
       {
         title: "Backend & Data",
@@ -230,7 +238,8 @@ export const portfolioConfig: PortfolioConfig = {
   },
   servicesSection: {
     title: "How I can help",
-    subtitle: "Available for full-time engineering teams and scoped freelance builds.",
+    subtitle:
+      "Available for full-time engineering teams and scoped freelance builds.",
     items: [
       {
         title: "Full-stack MVP Sprint",
@@ -264,7 +273,11 @@ export const portfolioConfig: PortfolioConfig = {
   },
   socials: [
     { label: "GitHub", href: "https://github.com", hoverColor: "primary" },
-    { label: "LinkedIn", href: "https://linkedin.com", hoverColor: "secondary" },
+    {
+      label: "LinkedIn",
+      href: "https://linkedin.com",
+      hoverColor: "secondary",
+    },
     { label: "X / Twitter", href: "https://x.com", hoverColor: "tertiary" },
   ],
 };
