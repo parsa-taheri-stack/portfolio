@@ -7,12 +7,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  ...(isProd && repoBase
-    ? {
-        basePath: repoBase,
-        assetPrefix: repoBase,
-      }
-    : {}),
+  basePath: isProd ? repoBase : "",
+  assetPrefix: isProd ? `${repoBase}/` : "",
 };
 
 export default nextConfig;
