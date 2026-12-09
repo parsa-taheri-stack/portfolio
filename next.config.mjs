@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === "production";
-const repoBase = ""; // Change to "/your-repo-name" if hosting at username.github.io/your-repo-name
+const repoBase = "/portfolio";
 
 const nextConfig = {
   output: "export",
