@@ -163,18 +163,18 @@ export const portfolioConfig: PortfolioConfig = {
       //   liveUrl: "#contact",
       //   sourceUrl: "https://github.com",
       // },
-      // {
-      //   id: "kavir-commerce",
-      //   title: "Kavir Commerce",
-      //   metric: "99.94% uptime",
-      //   metricColor: "tertiary",
-      //   stackLabel: "React.js • TypeScript • Tailwind • Node.js • MongoDB",
-      //   description:
-      //     "Multi-vendor storefront and inventory API built with compound MongoDB aggregation pipelines, JWT refresh rotation, and automated Docker builds.",
-      //   categories: ["backend"],
-      //   liveUrl: "#contact",
-      //   sourceUrl: "https://github.com",
-      // },
+      {
+        id: "devpulse",
+        title: "Dev-Pulse",
+        metric: "99.94% uptime",
+        metricColor: "tertiary",
+        stackLabel: "React.js • TypeScript • Tailwind • Node.js • MongoDB",
+        description:
+          "Lightweight Project, Kanban & Client-Status Management Built for Developers and Freelancers",
+        categories: ["Mern"],
+        liveUrl: "#contact",
+        sourceUrl: "https://github.com/parsa-taheri-stack/devpulse",
+      },
       {
         id: "todo-app",
         title: "Todo App",

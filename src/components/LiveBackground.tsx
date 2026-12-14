@@ -40,7 +40,10 @@ export default function LiveBackground() {
       canvas.height = Math.floor(height * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const targetCount = Math.max(24, Math.min(54, Math.floor((width * height) / 28000)));
+      const targetCount = Math.max(
+        24,
+        Math.min(54, Math.floor((width * height) / 28000)),
+      );
       if (nodes.length !== targetCount) {
         nodes = Array.from({ length: targetCount }, (_, i) => ({
           x: Math.random() * width,
@@ -118,7 +121,9 @@ export default function LiveBackground() {
 
     window.addEventListener("resize", resizeCanvas);
     if (!reducedMotion) {
-      window.addEventListener("pointermove", handlePointerMove, { passive: true });
+      window.addEventListener("pointermove", handlePointerMove, {
+        passive: true,
+      });
       window.addEventListener("pointerleave", handlePointerLeave);
     }
 
@@ -131,12 +136,18 @@ export default function LiveBackground() {
   }, []);
 
   return (
-    <div aria-hidden="true" className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+    <div
+      aria-hidden="true"
+      className="fixed inset-0 z-0 pointer-events-none overflow-hidden"
+    >
       <div className="animate-orb-a absolute -top-28 -left-24 w-[32rem] h-[32rem] rounded-full bg-primary/10 blur-3xl" />
       <div className="animate-orb-b absolute top-1/3 -right-24 w-[30rem] h-[30rem] rounded-full bg-secondary/10 blur-3xl" />
       <div className="animate-orb-c absolute -bottom-24 left-1/4 w-[28rem] h-[28rem] rounded-full bg-tertiary/10 blur-3xl" />
       <div className="animate-orb-a absolute top-2/3 left-1/2 w-[22rem] h-[22rem] rounded-full bg-success/10 blur-3xl" />
-      <canvas ref={canvasRef} className="absolute inset-0 w-full h-full opacity-60" />
+      <canvas
+        ref={canvasRef}
+        className="absolute inset-0 w-full h-full opacity-60"
+      />
     </div>
   );
 }
