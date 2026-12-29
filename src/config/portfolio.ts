@@ -151,18 +151,18 @@ export const portfolioConfig: PortfolioConfig = {
       { label: "Express & Docker", value: "backend" },
     ],
     items: [
-      // {
-      //   id: "pulsequeue",
-      //   title: "PulseQueue",
-      //   metric: "42ms p95",
-      //   metricColor: "success",
-      //   stackLabel: "Next.js • TypeScript • Tailwind • Express • MongoDB",
-      //   description:
-      //     "Distributed webhook delivery engine and background job monitor featuring exponential backoff retries and role-based team workspaces.",
-      //   categories: ["nextjs", "backend"],
-      //   liveUrl: "#contact",
-      //   sourceUrl: "https://github.com",
-      // },
+      {
+        id: "gravity",
+        title: "Gravity simulator",
+        metric: "42ms p95",
+        metricColor: "success",
+        stackLabel: "React • TypeScript • ThreeJs ",
+        description:
+          "simulating gravity and planets for fun , getting help with ai , my first ai project",
+        categories: ["ReactJs", "ThreeJs"],
+        liveUrl: "#contact",
+        sourceUrl: "https://github.com/parsa-taher-stack/gravity",
+      },
       {
         id: "devpulse",
         title: "Dev-Pulse",
